@@ -1,4 +1,8 @@
-huggingface-hub
-paddleocr
-paddlepaddle
-db-sqlite3
+torch>=1.13.0
+torchvision>=0.14.0
+ultralytics             # for YOLOv8-style model loading
+opencv-python
+pillow==9.5.0
+numpy
+imutils
+easyocr
